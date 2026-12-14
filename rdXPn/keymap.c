@@ -305,7 +305,26 @@ bool is_flow_tap_key(uint16_t keycode) {
 
 
 // Key Overrides
+// Shift + backspace = delete
 const key_override_t delete_key_override = ko_make_basic(MOD_MASK_SHIFT, LT(2,KC_BSPC), KC_DELETE);
+
+// Shift + ( on symbol layer = {
+const key override_t lcurly_key_override = ko_make_with_layers(MOD_MASK_SHIFT, KC_LPRN, KC_LCBR, 2);
+
+// Shift + ) on symbol layer = }
+const key override_t rcurly_key_override = ko_make_with_layers(MOD_MASK_SHIFT, KC_RPRN, KC_RCBR, 2);
+
+// Option + ( on symbol layer = [
+const key override_t lbracket_key_override = ko_make_with_layers(MOD_MASK_ALT, KC_LPRN, A(KC_8), 2);
+
+// Option + ) on symbol layer = ]
+const key override_t rbracket_key_override = ko_make_with_layers(MOD_MASK_ALT, KC_RPRN, A(KC_9), 2);
+
+// Ctrl + ( on symbol layer = <
+const key override_t lessthan_key_override = ko_make_with_layers(MOD_MASK_CTRL, KC_LPRN, KC_LT, 2);
+
+// Ctrl + ) on symbol layer = >
+const key override_t greaterthan_key_override = ko_make_with_layers(MOD_MASK_CTRL, KC_RPRN, KC_GT, 2);
 
 // Shift + esc = ~
 //const key_override_t tilde_esc_override = ko_make_basic(MOD_MASK_SHIFT, LT(2, KC_ESCAPE), A(DK_DIAE));
@@ -318,6 +337,12 @@ const key_override_t delete_key_override = ko_make_basic(MOD_MASK_SHIFT, LT(2,KC
 
 const key_override_t *key_overrides[] = {
   &delete_key_override,
+  &lcurly_key_override,
+  &rcurly_key_override,
+  &lbracket_key_override,
+  &rbracket_key_override,
+  &lessthan_key_override,
+  &greaterthan_key_override
 //  &tilde_esc_override,
 //  &grave_esc_override,
 //  &acute_esc_override
