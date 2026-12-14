@@ -309,19 +309,19 @@ bool is_flow_tap_key(uint16_t keycode) {
 const key_override_t delete_key_override = ko_make_basic(MOD_MASK_SHIFT, LT(2,KC_BSPC), KC_DELETE);
 
 // Shift + ( on symbol layer = {
-const key_override_t lcurly_key_override = ko_make_with_layers(MOD_MASK_SHIFT, KC_LPRN, KC_LCBR, 2);
+const key_override_t lcurly_key_override = ko_make_with_layers(MOD_MASK_SHIFT, KC_LPRN, KC_LCBR, 1 << 2);
 
 // Shift + ) on symbol layer = }
-const key_override_t rcurly_key_override = ko_make_with_layers(MOD_MASK_SHIFT, KC_RPRN, KC_RCBR, 2);
+const key_override_t rcurly_key_override = ko_make_with_layers(MOD_MASK_SHIFT, KC_RPRN, KC_RCBR, 1 << 2);
 
 // Option + ( on symbol layer = [
-const key_override_t lbracket_key_override = ko_make_with_layers(MOD_MASK_ALT, KC_LPRN, A(KC_8), 2);
+const key_override_t lbracket_key_override = ko_make_with_layers(MOD_MASK_ALT, KC_LPRN, A(KC_8), 1 << 2);
 
 // Option + ) on symbol layer = ]
-const key_override_t rbracket_key_override = ko_make_with_layers(MOD_MASK_ALT, KC_RPRN, A(KC_9), 2);
+const key_override_t rbracket_key_override = ko_make_with_layers(MOD_MASK_ALT, KC_RPRN, A(KC_9), 1 << 2);
 
 // Ctrl + ( on symbol layer = <
-const key_override_t lessthan_key_override = ko_make_with_layers(MOD_MASK_CTRL, KC_LPRN, KC_LT, 2);
+const key_override_t lessthan_key_override = ko_make_with_layers(MOD_MASK_CTRL, KC_LPRN, KC_LT, 1 << 2);
 
 // Ctrl + ) on symbol layer = >
 const key_override_t greaterthan_key_override = ko_make_with_layers(MOD_MASK_CTRL, KC_RPRN, KC_GT, 2);
