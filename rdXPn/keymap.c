@@ -339,12 +339,12 @@ const key_override_t rbracket_key_override =
 // SHIFT + } = >
 const key_override_t lessthan_key_override =
     ko_make_with_layers_and_negmods(
-        MOD_MASK_SHIFT, KC_LCBR, KC_NUBS,
+        MOD_MASK_SHIFT, LALT(LSFT(KC_8)), KC_NUBS,
         SYMBOL_LAYER, MOD_MASK_CTRL | MOD_MASK_ALT | MOD_MASK_GUI);
 
 const key_override_t greaterthan_key_override =
     ko_make_with_layers_and_negmods(
-        MOD_MASK_SHIFT, KC_RCBR, S(KC_NUBS),
+        MOD_MASK_SHIFT, LALT(LSFT(KC_9)), S(KC_NUBS),
         SYMBOL_LAYER, MOD_MASK_CTRL | MOD_MASK_ALT | MOD_MASK_GUI);
 
 // Shift + esc = ~
