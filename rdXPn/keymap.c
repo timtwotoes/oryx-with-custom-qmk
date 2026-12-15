@@ -317,12 +317,12 @@ const key_override_t delete_key_override = ko_make_basic(MOD_MASK_SHIFT, LT(2,KC
 const key_override_t lcurly_key_override =
     ko_make_with_layers_and_negmods(
         MOD_MASK_SHIFT, DK_LPRN, ALGR(DK_7),
-        SYMBOL_LAYER, | MOD_MASK_CTRL | MOD_MASK_GUI);
+        SYMBOL_LAYER, MOD_MASK_CTRL | MOD_MASK_GUI);
 
 const key_override_t rcurly_key_override =
     ko_make_with_layers_and_negmods(
         MOD_MASK_SHIFT, DK_RPRN, ALGR(DK_0),
-        SYMBOL_LAYER, | MOD_MASK_CTRL | MOD_MASK_GUI);
+        SYMBOL_LAYER, MOD_MASK_CTRL | MOD_MASK_GUI);
 
 // Option + ( = [
 // Option + ) = ]
