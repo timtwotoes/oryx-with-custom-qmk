@@ -7,3 +7,5 @@
 #define DK_OSTR KC_QUOT
 #define DK_MINS KC_SLSH
 #define DK_QUOT KC_NUHS
+#define DK_LPRN S(KC_8)
+#define DK_RPRN S(KC_9)
