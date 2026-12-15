@@ -1,7 +1,6 @@
 #include QMK_KEYBOARD_H
 #include "version.h"
 #include "i18n.h"
-#include "keymap_danish.h"
 #define MOON_LED_LEVEL LED_LEVEL
 #ifndef ZSA_SAFE_RANGE
 #define ZSA_SAFE_RANGE SAFE_RANGE
@@ -316,36 +315,36 @@ const key_override_t delete_key_override = ko_make_basic(MOD_MASK_SHIFT, LT(2,KC
 // Shift + ) = }
 const key_override_t lcurly_key_override =
     ko_make_with_layers_and_negmods(
-        MOD_MASK_SHIFT, DK_LPRN, ALGR(LSFT(DK_8)),
+        MOD_MASK_SHIFT, DK_LPRN, ALGR(LSFT(KC_8)),
         SYMBOL_LAYER, MOD_MASK_ALT | MOD_MASK_CTRL | MOD_MASK_GUI);
 
 const key_override_t rcurly_key_override =
     ko_make_with_layers_and_negmods(
-        MOD_MASK_SHIFT, DK_RPRN, ALGR(LSFT(DK_9)),
+        MOD_MASK_SHIFT, DK_RPRN, ALGR(LSFT(KC_9)),
         SYMBOL_LAYER, MOD_MASK_ALT | MOD_MASK_CTRL | MOD_MASK_GUI);
 
 // Option + ( = [
 // Option + ) = ]
 const key_override_t lbracket_key_override =
     ko_make_with_layers_and_negmods(
-        MOD_MASK_ALT, DK_LPRN, DK_LBRC,
+        MOD_MASK_ALT, DK_LPRN, ALGR(KC_8),
         SYMBOL_LAYER, MOD_MASK_SHIFT | MOD_MASK_CTRL | MOD_MASK_GUI);
 
 const key_override_t rbracket_key_override =
     ko_make_with_layers_and_negmods(
-        MOD_MASK_ALT, DK_RPRN, DK_RBRC,
+        MOD_MASK_ALT, DK_RPRN, ALGR(KC_9),
         SYMBOL_LAYER, MOD_MASK_SHIFT | MOD_MASK_CTRL | MOD_MASK_GUI);
 
 // Ctrl + ( = <
 // Ctrl + ) = >
 const key_override_t lessthan_key_override =
     ko_make_with_layers_and_negmods(
-        MOD_MASK_CTRL, DK_LPRN, DK_LABK,
+        MOD_MASK_CTRL, DK_LPRN, KC_NUBS,
         SYMBOL_LAYER, MOD_MASK_SHIFT | MOD_MASK_ALT | MOD_MASK_GUI);
 
 const key_override_t greaterthan_key_override =
     ko_make_with_layers_and_negmods(
-        MOD_MASK_CTRL, DK_RPRN, DK_RABK,
+        MOD_MASK_CTRL, DK_RPRN, S(KC_NUBS),
         SYMBOL_LAYER, MOD_MASK_SHIFT | MOD_MASK_ALT | MOD_MASK_GUI);
 
 // Shift + esc = ~
