@@ -9,5 +9,3 @@
 #define DK_QUOT KC_NUHS
 #define DK_LPRN S(KC_8)
 #define DK_RPRN S(KC_9)
-#define DK_LCBR ALGR(KC_7)
-#define DK_RCBR ALGR(KC_0)
