@@ -362,8 +362,8 @@ const key_override_t *key_overrides[] = {
 //  &rcurly_key_override,
   &lbracket_key_override,
   &rbracket_key_override,
-  &lessthan_key_override,
-  &greaterthan_key_override
+//  &lessthan_key_override,
+//  &greaterthan_key_override
 //  &tilde_esc_override,
 //  &grave_esc_override,
 //  &acute_esc_override
