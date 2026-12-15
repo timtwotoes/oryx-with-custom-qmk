@@ -321,7 +321,7 @@ const key_override_t lcurly_key_override =
 
 const key_override_t rcurly_key_override =
     ko_make_with_layers_and_negmods(
-        MOD_MASK_SHIFT, DK_RPRN, ALGR(LSHFT(DK_0)),
+        MOD_MASK_SHIFT, DK_RPRN, ALGR(LSFT(DK_0)),
         SYMBOL_LAYER, MOD_MASK_ALT | MOD_MASK_CTRL | MOD_MASK_GUI);
 
 // Option + ( = [
