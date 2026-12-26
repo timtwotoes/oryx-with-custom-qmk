@@ -327,25 +327,25 @@ const key_override_t delete_key_override = ko_make_basic(MOD_MASK_SHIFT, LT(2,KC
 // Shift + ) = ]
 const key_override_t lbracket_key_override =
     ko_make_with_layers_and_negmods(
-        MOD_MASK_SHIFT, DK_LPRN, ALGR(KC_8),
-        SYMBOL_LAYER, MOD_MASK_ALT | MOD_MASK_CTRL | MOD_MASK_GUI);
+        MOD_MASK_CTRL, DK_LPRN, ALGR(KC_8),
+        SYMBOL_LAYER, MOD_MASK_ALT | MOD_MASK_SHIFT | MOD_MASK_GUI);
 
 const key_override_t rbracket_key_override =
     ko_make_with_layers_and_negmods(
-        MOD_MASK_SHIFT, DK_RPRN, ALGR(KC_9),
-        SYMBOL_LAYER, MOD_MASK_ALT | MOD_MASK_CTRL | MOD_MASK_GUI);
+        MOD_MASK_CTRL, DK_RPRN, ALGR(KC_9),
+        SYMBOL_LAYER, MOD_MASK_ALT | MOD_MASK_SHIFT | MOD_MASK_GUI);
 
 // SHIFT + { = <
 // SHIFT + } = >
 const key_override_t lessthan_key_override =
     ko_make_with_layers_and_negmods(
-        MOD_MASK_SHIFT, LALT(LSFT(KC_8)), DK_LABK,
-        SYMBOL_LAYER, MOD_MASK_CTRL | MOD_MASK_ALT | MOD_MASK_GUI);
+        MOD_MASK_CTRL, LALT(LSFT(KC_8)), DK_LABK,
+        SYMBOL_LAYER, MOD_MASK_SHIFT | MOD_MASK_ALT | MOD_MASK_GUI);
 
 const key_override_t greaterthan_key_override =
     ko_make_with_layers_and_negmods(
-        MOD_MASK_SHIFT, LALT(LSFT(KC_9)), S(DK_LABK),
-        SYMBOL_LAYER, MOD_MASK_CTRL | MOD_MASK_ALT | MOD_MASK_GUI);
+        MOD_MASK_CTRL, LALT(LSFT(KC_9)), S(DK_LABK),
+        SYMBOL_LAYER, MOD_MASK_SHIFT | MOD_MASK_ALT | MOD_MASK_GUI);
 
 // Shift + esc = ~
 //const key_override_t tilde_esc_override = ko_make_basic(MOD_MASK_SHIFT, LT(2, KC_ESCAPE), A(DK_DIAE));
