@@ -8,7 +8,5 @@
 #define DK_MINS KC_SLSH
 #define DK_QUOT KC_NUHS
 #define DK_RABK S(KC_NUBS)
-#define DK_LCBR ALGR(KC_7)
-#define DK_RCBR ALGR(KC_0)
 #define DK_LBRC ALGR(KC_8)
 #define DK_RBRC ALGR(KC_9)
