@@ -38,9 +38,9 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
   ),
   [2] = LAYOUT_voyager(
     KC_F1,          KC_F2,          KC_F3,          KC_F4,          KC_F5,          KC_F6,                                          KC_F7,          KC_F8,          KC_F9,          KC_F10,         KC_F11,         KC_F12,         
-    KC_CAPS,        KC_NO,          KC_NO,          KC_NO,          KC_NO,          KC_NO,                                          KC_NO,          KC_NO,          KC_NO,          KC_NO,          KC_NO,          KC_NO,          
-    KC_NO,          KC_NO,          KC_NO,          DK_LPRN,        DK_RPRN,        KC_NO,                                          KC_NO,          KC_RIGHT_SHIFT, KC_RIGHT_CTRL,  KC_RIGHT_ALT,   KC_RIGHT_GUI,   KC_NO,          
-    KC_NO,          KC_NO,          KC_NO,          LALT(LSFT(KC_8)),LALT(LSFT(KC_9)),KC_NO,                                          KC_NO,          KC_NO,          KC_NO,          KC_NO,          KC_NO,          KC_NO,          
+    KC_CAPS,        KC_NO,          KC_NO,          DK_LABK,        DK_RABK,        KC_NO,                                          KC_NO,          KC_NO,          KC_NO,          KC_NO,          KC_NO,          KC_NO,          
+    KC_NO,          KC_NO,          KC_NO,          DK_LCBR,        DK_RCBR,        KC_NO,                                          KC_NO,          KC_RIGHT_SHIFT, KC_RIGHT_CTRL,  KC_RIGHT_ALT,   KC_RIGHT_GUI,   KC_NO,          
+    KC_NO,          KC_NO,          KC_NO,          DK_LBRC,        DK_RBRC,        KC_NO,                                          KC_NO,          KC_NO,          KC_NO,          KC_NO,          KC_NO,          KC_NO,          
                                                     MAC_LOCK,       KC_TRANSPARENT,                                 KC_TRANSPARENT, CW_TOGG
   ),
   [3] = LAYOUT_voyager(
@@ -136,7 +136,7 @@ void keyboard_post_init_user(void) {
 }
 
 const uint8_t PROGMEM ledmap[][RGB_MATRIX_LED_COUNT][3] = {
-    [2] = { {0,0,255}, {0,0,255}, {0,0,255}, {0,0,255}, {0,0,255}, {0,0,255}, {188,255,255}, {0,0,0}, {0,0,0}, {0,0,0}, {0,0,0}, {0,0,0}, {0,0,0}, {0,0,0}, {0,0,0}, {69,255,255}, {69,255,255}, {0,0,0}, {0,0,0}, {0,0,0}, {0,0,0}, {69,255,255}, {69,255,255}, {0,0,0}, {0,0,255}, {0,0,0}, {0,0,255}, {0,0,255}, {0,0,255}, {0,0,255}, {0,0,255}, {0,0,255}, {0,0,0}, {0,0,0}, {0,0,0}, {0,0,0}, {0,0,0}, {0,0,0}, {0,0,0}, {69,255,255}, {69,255,255}, {69,255,255}, {69,255,255}, {0,0,0}, {0,0,0}, {0,0,0}, {0,0,0}, {0,0,0}, {0,0,0}, {0,0,0}, {0,0,0}, {229,218,204} },
+    [2] = { {0,0,255}, {0,0,255}, {0,0,255}, {0,0,255}, {0,0,255}, {0,0,255}, {188,255,255}, {0,0,0}, {0,0,0}, {69,255,255}, {69,255,255}, {0,0,0}, {0,0,0}, {0,0,0}, {0,0,0}, {69,255,255}, {69,255,255}, {0,0,0}, {0,0,0}, {0,0,0}, {0,0,0}, {69,255,255}, {69,255,255}, {0,0,0}, {0,0,255}, {0,0,0}, {0,0,255}, {0,0,255}, {0,0,255}, {0,0,255}, {0,0,255}, {0,0,255}, {0,0,0}, {0,0,0}, {0,0,0}, {0,0,0}, {0,0,0}, {0,0,0}, {0,0,0}, {69,255,255}, {69,255,255}, {69,255,255}, {69,255,255}, {0,0,0}, {0,0,0}, {0,0,0}, {0,0,0}, {0,0,0}, {0,0,0}, {0,0,0}, {0,0,0}, {229,218,204} },
 
     [3] = { {0,0,255}, {0,0,255}, {0,0,255}, {0,0,255}, {0,0,255}, {0,0,255}, {169,255,255}, {169,255,255}, {169,255,255}, {0,0,0}, {0,0,0}, {0,0,0}, {0,0,0}, {69,255,255}, {69,255,255}, {69,255,255}, {69,255,255}, {0,0,0}, {0,0,0}, {0,0,0}, {0,0,0}, {169,255,255}, {169,255,255}, {169,255,255}, {69,255,255}, {0,0,0}, {0,0,255}, {0,0,255}, {0,0,255}, {0,0,255}, {0,0,255}, {0,0,255}, {195,255,255}, {195,188,242}, {69,255,255}, {195,188,242}, {0,0,0}, {0,255,255}, {195,255,255}, {69,255,255}, {69,255,255}, {69,255,255}, {0,0,0}, {0,0,0}, {0,0,0}, {14,247,161}, {14,247,161}, {0,0,0}, {0,0,0}, {0,0,0}, {0,0,0}, {0,0,0} },
 
@@ -309,7 +309,7 @@ bool is_flow_tap_key(uint16_t keycode) {
 const key_override_t delete_key_override = ko_make_basic(MOD_MASK_SHIFT, LT(2,KC_BSPC), KC_DELETE);
 
 
-#define SYMBOL_LAYER (1 << 2)
+//#define SYMBOL_LAYER (1 << 2)
 
 // Shift + ( = {
 // Shift + ) = }
@@ -325,27 +325,27 @@ const key_override_t delete_key_override = ko_make_basic(MOD_MASK_SHIFT, LT(2,KC
 
 // Shift + ( = [
 // Shift + ) = ]
-const key_override_t lbracket_key_override =
-    ko_make_with_layers_and_negmods(
-        MOD_MASK_CTRL, DK_LPRN, ALGR(KC_8),
-        SYMBOL_LAYER, MOD_MASK_ALT | MOD_MASK_SHIFT | MOD_MASK_GUI);
-
-const key_override_t rbracket_key_override =
-    ko_make_with_layers_and_negmods(
-        MOD_MASK_CTRL, DK_RPRN, ALGR(KC_9),
-        SYMBOL_LAYER, MOD_MASK_ALT | MOD_MASK_SHIFT | MOD_MASK_GUI);
+//const key_override_t lbracket_key_override =
+//    ko_make_with_layers_and_negmods(
+//        MOD_MASK_CTRL, DK_LPRN, ALGR(KC_8),
+//        SYMBOL_LAYER, MOD_MASK_ALT | MOD_MASK_SHIFT | MOD_MASK_GUI);
+//
+//const key_override_t rbracket_key_override =
+//    ko_make_with_layers_and_negmods(
+//        MOD_MASK_CTRL, DK_RPRN, ALGR(KC_9),
+//        SYMBOL_LAYER, MOD_MASK_ALT | MOD_MASK_SHIFT | MOD_MASK_GUI);
 
 // SHIFT + { = <
 // SHIFT + } = >
-const key_override_t lessthan_key_override =
-    ko_make_with_layers_and_negmods(
-        MOD_MASK_CTRL, LALT(LSFT(KC_8)), DK_LABK,
-        SYMBOL_LAYER, MOD_MASK_SHIFT | MOD_MASK_ALT | MOD_MASK_GUI);
-
-const key_override_t greaterthan_key_override =
-    ko_make_with_layers_and_negmods(
-        MOD_MASK_CTRL, LALT(LSFT(KC_9)), S(DK_LABK),
-        SYMBOL_LAYER, MOD_MASK_SHIFT | MOD_MASK_ALT | MOD_MASK_GUI);
+//const key_override_t lessthan_key_override =
+//    ko_make_with_layers_and_negmods(
+//        MOD_MASK_CTRL, LALT(LSFT(KC_8)), DK_LABK,
+//        SYMBOL_LAYER, MOD_MASK_SHIFT | MOD_MASK_ALT | MOD_MASK_GUI);
+//
+//const key_override_t greaterthan_key_override =
+//    ko_make_with_layers_and_negmods(
+//        MOD_MASK_CTRL, LALT(LSFT(KC_9)), S(DK_LABK),
+//        SYMBOL_LAYER, MOD_MASK_SHIFT | MOD_MASK_ALT | MOD_MASK_GUI);
 
 // Shift + esc = ~
 //const key_override_t tilde_esc_override = ko_make_basic(MOD_MASK_SHIFT, LT(2, KC_ESCAPE), A(DK_DIAE));
@@ -360,10 +360,10 @@ const key_override_t *key_overrides[] = {
   &delete_key_override,
 //  &lcurly_key_override,
 //  &rcurly_key_override,
-  &lbracket_key_override,
-  &rbracket_key_override,
-  &lessthan_key_override,
-  &greaterthan_key_override
+//  &lbracket_key_override,
+//  &rbracket_key_override,
+//  &lessthan_key_override,
+//  &greaterthan_key_override
 //  &tilde_esc_override,
 //  &grave_esc_override,
 //  &acute_esc_override
